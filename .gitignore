@@ -1,0 +1,6 @@
+*.log
+*.txt
+!kd2.cfg
+CoreRR.cfg
+kernel-mode.sys
+payload/
